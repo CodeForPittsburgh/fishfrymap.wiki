@@ -1,5 +1,7 @@
 # Things we want to capture
 
+(This is a pseudo data model).
+
 | field | type | what is this | critical | 
 | --- | --- | --- | --- | 
 | venue name | string | name of the the place | yes |
@@ -12,7 +14,7 @@
 | alcohol | boolean | indicate if alcohol is served | no | 
 | homemade pierogies | boolean | indicate if piergies are homemade (if no piergies, leave empty) | no |
 | lunch | boolean | indicate if lunch is served | no | 
-| datetime | TBD | dates/times of events (format of this in data model is TBD) | yes |
+| datetime | TBD | array of datetime ranges, each item representing an event | yes |
 | menu | string | text dump of menu items and prices if available | no |
 | etc | string | describe any other things (e.g., Delivery for local businesses only; minimum $50 order) | no |
 | phone | int | phone number | no |
