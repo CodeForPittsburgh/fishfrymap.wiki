@@ -1,6 +1,6 @@
 # Things we want to capture
 
-(This is a pseudo data model).
+*This is a pseudo-schema.*
 
 | field | type | what is this | critical | 
 | --- | --- | --- | --- | 
@@ -14,7 +14,7 @@
 | alcohol | boolean | indicate if alcohol is served | no | 
 | homemade pierogies | boolean | indicate if piergies are homemade (if no piergies, leave empty) | no |
 | lunch | boolean | indicate if lunch is served | no | 
-| datetime | TBD | array of datetime ranges, each item representing an event | yes |
+| datetime | TBD | array of two item arrays containing [date objects](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date) representing start and end of individual events. `{[2017-03-17T16:00:00.000Z, 2017-03-17T21:00:00.000Z],...}` | yes |
 | menu | string | text dump of menu items and prices if available | no |
 | etc | string | describe any other things (e.g., Delivery for local businesses only; minimum $50 order) | no |
 | phone | int | phone number | no |
@@ -25,5 +25,3 @@
 Null values are OK! Leave it blank if not known.
 
 # Dates/times
-
-Need to represent multiple dates, with potentially multiple time ranges for each date (e.g., lunch 11:30-1, dinner 4-7)
