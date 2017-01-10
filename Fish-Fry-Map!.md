@@ -18,3 +18,7 @@
 | publish | boolean | flag to indicate if row is to be published, if it has been verified | yes | 
 
 Null values are OK! Leave it blank if not known.
+
+# Dates/times
+
+Need to represent multiple dates, with potentially multiple time ranges for each date (e.g., lunch 11:30-1, dinner 4-7)
