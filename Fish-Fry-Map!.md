@@ -10,7 +10,7 @@
 | open Ash Wednesday | boolean | indicate if open on Ash Wednesday | no | 
 | open Friday | boolean | indicate if open on Good Friday | no | 
 | church | boolean | indicate if venue is a church | no | 
-| takeout | boolean | indicate if take-out is available | no | 
+| take out | boolean | indicate if take-out is available | no | 
 | alcohol | boolean | indicate if alcohol is served | no | 
 | homemade pierogies | boolean | indicate if piergies are homemade (if no piergies, leave empty) | no |
 | lunch | boolean | indicate if lunch is served | no | 
