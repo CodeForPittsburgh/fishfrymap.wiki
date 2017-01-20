@@ -8,14 +8,6 @@ Check boxes to allow users to select which combination of things they want in th
 * [X] Open for Lunch :spaghetti: 
 
 
-# Map Tech Inspiration
-
-* https://github.com/bmcbride/bootleaf
-* http://clhenrick.io/using-cartodb-and-datatables/#using-the-cartodb-js-library
-* https://github.com/clhenrick/React-Leaflet-demo
-* http://gassc.github.io/pcbwmap/
-
-
 # Attributes about the fish fries that we want to capture
 
 *This is a pseudo-schema.*
