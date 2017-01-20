@@ -1,1 +1,1 @@
-Welcome to the fishfrymap wiki!
+This wiki provides a project roadmap for the Fish Fry Map.
