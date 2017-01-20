@@ -22,10 +22,8 @@
 | website | url | event url if available, venue url otherwise | no |
 | publish | boolean | flag to indicate if row is to be published, if it has been verified | yes | 
 
-# How we're going to fill it out.
+# How we're going to complete the database.
 
-Pre-populate the entire table with venues and their relevant attributes from last year where possible. Flag for no publication until verified.
-
-Null values are OK! Leave it blank if not known.
-
-Create a form to facilitate editing of data, particularly the date stuff.
+* We'll pre-populate the entire database with venues and their relevant attributes from last year where possible. All will get a flag for no publication until verified.
+* In adding/updated events, `null` values are OK! Leave it blank if not known.
+* We'll create a simple form UI to facilitate editing of data.
