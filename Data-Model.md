@@ -1,13 +1,3 @@
-# New search and symbol logic 
-Colors and or relevant icons used to indicate just the type of venue. Data just captures church or not a church, though venue type can be found in description. (Maybe parse that out with a keyword search?)
-
-Check boxes to allow users to select which combination of things they want in their Fish Fry:
-
-* [X] Alcohol :beer: 
-* [X] Homemade Pierogies :sweet_potato: 
-* [X] Open for Lunch :spaghetti: 
-
-
 # Attributes about the fish fries that we want to capture
 
 *This is a pseudo-schema.*
