@@ -16,6 +16,8 @@ The form will simplify data entry, and provide some lightweight domain enforceme
 
 Particularly for the dates, this will be important.
 
+For dates: calendar selector for the day; dropdown for the start time; dropdown for the end time. Dropdowns provide presets at 15 minute intervals. For the initial data, set all dates to Fridays in Lent, but leave times blank. Create a flash/flag to highlight that event times are missing (use also for form validation before user submits).
+
 ## Table
 
 A quick, paged table view of data points currently shown on the map. Dynamically updates with extent changes. Selecting in table will select on map, and vice versa, bringing in relevant data to the form for editing.
